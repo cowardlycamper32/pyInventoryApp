@@ -7,7 +7,5 @@ def index():
     return "<p> This site is under construction </p>"
 
 
-def remove
-
 if __name__ == '__main__':
     app.run(debug=True)
