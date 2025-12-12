@@ -40,5 +40,3 @@ def getAllInv():
         cursor = conn.cursor()
         data = cursor.execute("SELECT * FROM inv").fetchall()
     return data
-insertIntoInv({'code': '4088600276229', 'product_name': 'Cola original'})
-print(getAllInv())
